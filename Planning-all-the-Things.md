@@ -7,8 +7,8 @@ Taking a cue from the great book [Building APIs You Won't Hate](http://leanpub.c
 - Update `WordController::update('words/{id}')`
 - Delete `WordController::delete('words/{id}')`
 - List `WordController::list('words')`
--- Search using a regular expression
--- Paginate, even!
+    -- Search using a regular expression
+    -- Paginate, even!
 
 ## Code
 - `WordController`
